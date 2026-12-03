@@ -1,0 +1,29 @@
+[project]
+name = "modulo3"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Luiz Fernando Rovaris", email = "frindorovaris@hotmail.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "agno>=3.2.1",
+    "chromadb>=1.5.9",
+    "fastapi[standard]>=0.165.0",
+    "greenlet>=3.5.6",
+    "openai>=3.61.0",
+    "pypdf>=7.2.0",
+    "python-dotenv>=1.2.4",
+    "sqlalchemy>=2.1.9",
+    "streamlit>=1.67.0",
+    "uvicorn>=0.55.0",
+    "watchdog>=7.1.1",
+]
+
+[project.scripts]
+modulo3 = "modulo3:main"
+
+[build-system]
+requires = ["uv_build>=0.13.1,<0.14.0"]
+build-backend = "uv_build"
